@@ -1,0 +1,373 @@
+<html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Notificação de Cortesia Familiar • Aniversário do Cainã</title>
+  <!-- Tailwind CSS para layout responsivo -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Fontes modernas e legíveis à distância no telão -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+          },
+          boxShadow: {
+            'pop': '6px 6px 0px 0px #18181b',
+            'pop-sm': '3px 3px 0px 0px #18181b',
+            'pop-lg': '10px 10px 0px 0px #18181b',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * {
+      -webkit-tap-highlight-color: transparent;
+      box-sizing: border-box;
+    }
+
+    /* Fundo festivo super vibrante com gradiente vivo */
+    body {
+      background: linear-gradient(135deg, #ff2a85 0%, #ff7b00 50%, #ffcf00 100%);
+      color: #18181b;
+      overflow-x: hidden;
+    }
+
+    /* Padrão sutil de confetes geométricos no fundo */
+    .confetti-pattern {
+      background-image:
+        radial-gradient(#ffffff 2.5px, transparent 2.5px),
+        radial-gradient(#3b82f6 2.5px, transparent 2.5px),
+        radial-gradient(#10b981 2.5px, transparent 2.5px);
+      background-size: 60px 60px;
+      background-position: 0 0, 20px 30px, 40px 10px;
+    }
+
+    /* Transição elástica e rápida para o botão que foge ao toque */
+    #btn-confirmar {
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+                  background-color 0.2s ease;
+      touch-action: manipulation;
+    }
+
+    #btn-recusar {
+      touch-action: manipulation;
+    }
+
+    @keyframes popIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.95) translateY(10px);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    .animate-pop-in {
+      animation: popIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen w-full confetti-pattern flex items-center justify-center p-4 sm:p-6 md:p-8 select-none">
+
+  <!-- Cartão Central Iluminado (Estilo Neo-Brutalista Festivo) -->
+  <main id="invite-card" class="relative w-full max-w-lg lg:max-w-xl bg-[#fffdf7] border-[3px] border-zinc-900 rounded-3xl shadow-pop-lg p-6 sm:p-8 md:p-10 animate-pop-in overflow-hidden">
+    
+    <!-- Faixa superior tricolor festiva -->
+    <div class="absolute top-0 left-0 right-0 h-2.5 flex">
+      <div class="flex-1 bg-[#ff2a85]"></div>
+      <div class="flex-1 bg-[#00d2ff]"></div>
+      <div class="flex-1 bg-[#ffcf00]"></div>
+      <div class="flex-1 bg-[#10b981]"></div>
+    </div>
+
+    <!-- Cabeçalho / Badge Protocolar -->
+    <header class="mb-5 pt-1">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#ffcf00] border-2 border-zinc-900 shadow-pop-sm text-xs font-bold tracking-wide text-zinc-900 uppercase mb-4">
+        <span class="w-2 h-2 rounded-full bg-[#ff2a85]"></span>
+        Notificação de Cortesia Familiar
+      </div>
+
+      <h1 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-zinc-900 mb-3 leading-tight">
+        Aniversário do Cainã
+      </h1>
+
+      <div class="inline-block bg-[#e0f2fe] border-2 border-zinc-900 rounded-xl px-3.5 py-2 text-xs sm:text-sm font-semibold text-zinc-900">
+        Para: <span class="text-[#db2777] font-bold">Ex (Contato Salvo por Obrigação)</span>
+      </div>
+    </header>
+
+    <!-- Texto Frio e Educado -->
+    <section class="mb-6">
+      <p class="text-sm sm:text-base md:text-lg text-zinc-700 leading-relaxed font-medium">
+        Como você ainda mantém contato com a minha família e seria socialmente estranho não avisar, fica aqui o convite formal para a comemoração de hoje. Não precisa se sentir pressionado a comparecer. De verdade.
+      </p>
+    </section>
+
+    <!-- Bloco de Informações Logísticas Colorido -->
+    <section class="bg-[#fef3c7]/70 border-2 border-zinc-900 rounded-2xl p-4 sm:p-5 mb-6 space-y-3 text-xs sm:text-sm md:text-base shadow-pop-sm">
+      <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1 border-b-2 border-zinc-900/10 pb-2.5">
+        <span class="font-display text-xs uppercase tracking-wider font-bold text-[#ff2a85]">Data</span>
+        <span class="text-zinc-900 font-bold sm:text-right">01 de Dezembro de 2026 (Hoje)</span>
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1 border-b-2 border-zinc-900/10 pb-2.5">
+        <span class="font-display text-xs uppercase tracking-wider font-bold text-[#0284c7]">Horário</span>
+        <span class="text-zinc-900 font-bold sm:text-right">19h30</span>
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1 border-b-2 border-zinc-900/10 pb-2.5">
+        <span class="font-display text-xs uppercase tracking-wider font-bold text-[#059669]">Local</span>
+        <span class="text-zinc-900 font-bold sm:text-right">Casa do Cainã (você já sabe o caminho)</span>
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
+        <span class="font-display text-xs uppercase tracking-wider font-bold text-[#7c3aed]">Traje</span>
+        <span class="text-zinc-900 font-bold sm:text-right">Qualquer um, ninguém vai reparar</span>
+      </div>
+    </section>
+
+    <!-- Toast / Balão de Feedback Seco -->
+    <div id="status-box" class="min-h-[52px] mb-5 flex items-center justify-center">
+      <p id="status-message" class="hidden w-full text-center text-xs sm:text-sm font-bold text-zinc-900 bg-[#a7f3d0] border-2 border-zinc-900 shadow-pop-sm rounded-xl px-4 py-2.5">
+        <!-- Preenchido via JS -->
+      </p>
+    </div>
+
+    <!-- Arena dos Botões (Otimizada para toque no celular) -->
+    <section id="button-arena" class="relative w-full min-h-[120px] sm:min-h-[110px] flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4 mb-6">
+      
+      <!-- Botão Principal Grande e Convidativo: "Não poderei comparecer" -->
+      <button
+        id="btn-recusar"
+        type="button"
+        class="w-full sm:w-auto flex-1 py-4 px-6 rounded-2xl bg-[#ff2a85] hover:bg-[#f41c78] active:translate-x-[2px] active:translate-y-[2px] border-2 border-zinc-900 shadow-pop text-white font-display font-bold text-base sm:text-lg tracking-wide transition-all cursor-pointer z-10"
+      >
+        Não poderei comparecer
+      </button>
+
+      <!-- Botão Secundário Pequeno e Evasivo: "Confirmar presença" -->
+      <button
+        id="btn-confirmar"
+        type="button"
+        class="py-2.5 px-4 rounded-xl bg-[#e4e4e7] hover:bg-[#d4d4d8] border-2 border-zinc-900 shadow-pop-sm text-zinc-800 text-xs sm:text-sm font-bold cursor-pointer z-20"
+      >
+        Confirmar presença
+      </button>
+    </section>
+
+    <!-- Rodapé Protocolar -->
+    <footer class="pt-4 border-t-2 border-zinc-900/15 space-y-2.5">
+      <p class="text-xs text-zinc-600 font-medium leading-relaxed">
+        * Minha mãe e a tia Cláudia perguntaram de você essa semana, então estou cumprindo minha parte. Não precisa levar presente (nem ir).
+      </p>
+
+      <div class="flex items-center justify-between text-[11px] font-bold text-zinc-500 uppercase tracking-wider">
+        <span>Protocolo: Cortesia-2026</span>
+        <span id="attempt-counter">Tentativas de confirmar: 0</span>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Modal / Overlay de Tela Cheia com Fundo Escuro e Caixa Branca Sólida -->
+  <div id="result-screen" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6" style="background-color: rgba(15, 23, 42, 0.72); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);">
+    <div class="w-full max-w-md bg-[#ffffff] border-[3px] border-[#18181b] rounded-3xl p-6 sm:p-8 text-center animate-pop-in" style="box-shadow: 8px 8px 0px 0px #18181b;">
+      <div id="result-badge" class="w-16 h-16 mx-auto rounded-2xl bg-[#ffcf00] border-2 border-zinc-900 shadow-pop flex items-center justify-center mb-5 text-zinc-900">
+        <!-- Ícone SVG limpo -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+      </div>
+
+      <span id="result-tag" class="inline-block px-3 py-1 rounded-full bg-[#e0f2fe] border-2 border-zinc-900 text-[11px] font-bold uppercase tracking-widest text-zinc-900 mb-3">
+        Status Atualizado
+      </span>
+
+      <h2 id="result-title" class="font-display text-2xl sm:text-3xl font-bold text-zinc-900 mb-3">
+        Ausência Registrada
+      </h2>
+
+      <p id="result-text" class="text-sm sm:text-base md:text-lg text-zinc-700 font-medium max-w-md mx-auto leading-relaxed mb-8">
+        "Obrigado pela sinceridade. Sua ausência já era esperada e foi registrada com sucesso."
+      </p>
+
+      <button
+        id="btn-reset"
+        type="button"
+        class="w-full sm:w-auto py-3 px-6 rounded-xl bg-[#00d2ff] hover:bg-[#00bce6] active:translate-x-[2px] active:translate-y-[2px] border-2 border-zinc-900 shadow-pop-sm text-zinc-900 text-xs sm:text-sm font-bold uppercase tracking-wider transition-all cursor-pointer"
+      >
+        Voltar ao convite
+      </button>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const card = document.getElementById('invite-card');
+      const btnConfirmar = document.getElementById('btn-confirmar');
+      const btnRecusar = document.getElementById('btn-recusar');
+      const btnReset = document.getElementById('btn-reset');
+      const statusMessage = document.getElementById('status-message');
+      const attemptCounter = document.getElementById('attempt-counter');
+
+      const resultScreen = document.getElementById('result-screen');
+      const resultBadge = document.getElementById('result-badge');
+      const resultTag = document.getElementById('result-tag');
+      const resultTitle = document.getElementById('result-title');
+      const resultText = document.getElementById('result-text');
+
+      let attempts = 0;
+      const MAX_ATTEMPTS = 7;
+
+      // Frases secas e engraçadas exibidas a cada tentativa de toque
+      const excuses = [
+        "Minha mãe que mandou chamar.",
+        "Vai ter pouca comida.",
+        "Tem certeza?",
+        "Erro: Vontade não detectada.",
+        "Melhor ficar em casa mesmo.",
+        "Sério? Pense bem."
+      ];
+
+      // Cores vibrantes para alternar o balão de feedback
+      const toastColors = [
+        "#fde047", // Amarelo vivo
+        "#67e8f9", // Ciano vibrante
+        "#f9a8d4", // Rosa chiclete
+        "#bef264", // Verde lima
+        "#fdba74", // Laranja claro
+        "#c4b5fd"  // Lilás vibrante
+      ];
+
+      /**
+       * Faz o botão "Confirmar presença" fugir dentro dos limites seguros do cartão
+       */
+      function handleConfirmAttempt(event) {
+        if (event) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+
+        attempts++;
+        attemptCounter.textContent = `Tentativas de confirmar: ${attempts}`;
+
+        // Na 7ª tentativa, exibe o modal irônico final
+        if (attempts >= MAX_ATTEMPTS) {
+          showFinalInsistenceModal();
+          return;
+        }
+
+        // Atualiza o balão colorido com a frase correspondente
+        const idx = (attempts - 1) % excuses.length;
+        statusMessage.textContent = excuses[idx];
+        statusMessage.style.backgroundColor = toastColors[idx];
+        statusMessage.classList.remove('hidden');
+
+        // Muda sutilmente o texto do botão fujão para provocar
+        if (attempts === 3) btnConfirmar.textContent = "Tem certeza?";
+        if (attempts === 5) btnConfirmar.textContent = "Desiste vai...";
+        if (attempts === 6) btnConfirmar.textContent = "Último aviso";
+
+        // Calcula área segura dentro do cartão para o botão nunca sair da viewport
+        const cardRect = card.getBoundingClientRect();
+        const btnRect = btnConfirmar.getBoundingClientRect();
+
+        const currentTransform = new DOMMatrix(window.getComputedStyle(btnConfirmar).transform);
+        const baseLeft = btnRect.left - currentTransform.m41;
+        const baseTop = btnRect.top - currentTransform.m42;
+
+        const padding = 22;
+        const minX = (cardRect.left + padding) - baseLeft;
+        const maxX = (cardRect.right - btnRect.width - padding) - baseLeft;
+        const minY = (cardRect.top + padding) - baseTop;
+        const maxY = (cardRect.bottom - btnRect.height - padding) - baseTop;
+
+        let targetX = Math.random() * (maxX - minX) + minX;
+        let targetY = Math.random() * (maxY - minY) + minY;
+
+        // Garante um deslocamento mínimo visível mesmo em telas estreitas de celular
+        if (Math.abs(targetX - currentTransform.m41) < 40 && Math.abs(targetY - currentTransform.m42) < 40) {
+          targetX = currentTransform.m41 > 0 ? minX : maxX;
+          targetY = currentTransform.m42 > 0 ? minY : maxY;
+        }
+
+        btnConfirmar.style.transform = `translate(${targetX}px, ${targetY}px)`;
+      }
+
+      /**
+       * Exibe confirmação cordial quando o usuário escolhe "Não poderei comparecer"
+       */
+      function showAbsenceModal() {
+        resultBadge.style.backgroundColor = "#10b981";
+        resultBadge.style.color = "#ffffff";
+        resultTag.textContent = "Resposta Ideal";
+        resultTitle.textContent = "Ausência Registrada";
+        resultText.textContent = '"Obrigado pela sinceridade. Sua ausência já era esperada e foi registrada com sucesso."';
+        resultScreen.classList.remove('hidden');
+      }
+
+      /**
+       * Exibe o desfecho irônico caso o usuário insista 7 vezes
+       */
+      function showFinalInsistenceModal() {
+        resultBadge.style.backgroundColor = "#ffcf00";
+        resultBadge.style.color = "#18181b";
+        resultTag.textContent = "Persistência Detectada";
+        resultTitle.textContent = "Presença Tolerada";
+        resultText.textContent = '"Ok, já que você insistiu tanto, o endereço é o mesmo que você já conhece. Não chegue cedo."';
+        resultScreen.classList.remove('hidden');
+      }
+
+      /**
+       * Exibe o desfecho irônico caso o usuário insista 7 vezes
+       */
+      function showFinalInsistenceModal() {
+        resultBadge.style.backgroundColor = "#ffcf00";
+        resultBadge.style.color = "#18181b";
+        resultTag.textContent = "Persistência Detectada";
+        resultTitle.textContent = "Presença Tolerada";
+        resultText.textContent = '"Ok, já que você insistiu tanto, o endereço é o mesmo que você já conhece. Não chegue cedo."';
+        resultScreen.classList.remove('hidden');
+        resultScreen.classList.add('animate-pop-in');
+      }
+
+      /**
+       * Reseta o estado do convite para facilitar testes no celular e apresentação no telão
+       */
+      function resetInvite() {
+        attempts = 0;
+        attemptCounter.textContent = `Tentativas de confirmar: 0`;
+        statusMessage.classList.add('hidden');
+        statusMessage.textContent = "";
+        btnConfirmar.textContent = "Confirmar presença";
+        btnConfirmar.style.transform = "translate(0px, 0px)";
+        resultScreen.classList.add('hidden');
+      }
+
+      // Eventos compatíveis com toque mobile e clique
+      btnConfirmar.addEventListener('click', handleConfirmAttempt);
+      btnRecusar.addEventListener('click', showAbsenceModal);
+      btnReset.addEventListener('click', resetInvite);
+
+      window.addEventListener('resize', () => {
+        if (attempts > 0) {
+          btnConfirmar.style.transform = "translate(0px, 0px)";
+        }
+      });
+    });
+  </script>
+</body>
+</html>
